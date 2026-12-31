@@ -2,6 +2,10 @@
 
 A React app that shows rice meals fetched from the FreeAPI meals endpoint.
 
+## Live Link
+
+https://react-meals-listing-phi.vercel.app
+
 ## Tech stack
 
 React 19, Vite, Fetch API
@@ -26,10 +30,7 @@ React 19, Vite, Fetch API
 You need Node.js 22.13+ and pnpm.
 
 ```bash
-git clone https://github.com/HiteshChoudhary4554/Meals-Listing-Interface-By-React.git
+git clone [https://github.com/HiteshChoudhary4554/Meals-Listing-Interface-By-React.git](https://github.com/HiteshChoudhary4554/Meals-Listing-Interface-By-React.git)
 cd Meals-Listing-Interface-By-React
 pnpm install
 pnpm dev
-```
-
-Open http://localhost:5173
